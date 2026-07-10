@@ -1,0 +1,12 @@
+| Table            |
+| ---------------- |
+| users            |
+| roles            |
+| permissions      |
+| role_permissions |
+| user_roles       |
+| refresh_tokens   |
+| sessions         |
+| devices          |
+| login_history    |
+| password_history |
